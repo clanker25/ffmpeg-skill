@@ -1,0 +1,48 @@
+{
+  "template": "tiktok",
+  "output": "$OUTPUT",
+  "clips": [
+    {
+      "src": "$INPUT"
+    }
+  ],
+  "frame": {
+    "aspect": "9:16",
+    "fit": "crop"
+  },
+  "brand": "$BRAND",
+  "captions": {
+    "text": "$CUES",
+    "animate": "pop",
+    "karaoke": false,
+    "size": 23,
+    "position": "bottom",
+    "margin": 63
+  },
+  "graphics": [
+    {
+      "template": "hook",
+      "title": "$TITLE",
+      "start": 1,
+      "end": 3
+    }
+  ],
+  "overlays": [
+    {
+      "image": "$LOGO",
+      "position": "top-left"
+    }
+  ],
+  "loudness": {
+    "lufs": -15,
+    "tp": -2.0
+  },
+  "export": {
+    "preset": "tiktok",
+    "normalize": true
+  },
+  "check": {
+    "platform": "tiktok",
+    "content": true
+  }
+}
