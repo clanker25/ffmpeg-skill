@@ -1,0 +1,22 @@
+{
+  "platform": "podcast",
+  "output": "$OUTPUT",
+  "clips": [
+    {
+      "src": "$INPUT"
+    }
+  ],
+  "silence": {
+    "threshold": -41,
+    "min_silence": 2.0,
+    "margin": 1.15
+  },
+  "loudness": {
+    "lufs": -32,
+    "tp": -1
+  },
+  "chapters": "$CHAPTERS",
+  "check": {
+    "content": true
+  }
+}
